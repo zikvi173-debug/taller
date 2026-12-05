@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taller</title>
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1U-lR8ovaBYDeX33gY1CTeICjiI-oZDqj=s192">
+<link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1U-lR8ovaBYDeX33gY1CTeICjiI-oZDqj=s180">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Taller">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>
+  html,body{margin:0;height:100%;background:#0f172a;overflow:hidden}
+  #carga{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#cbd5e1;font:15px system-ui,Arial,sans-serif}
+  #carga img{width:96px;height:96px;border-radius:22px}
+  iframe{position:fixed;left:0;right:0;bottom:0;top:env(safe-area-inset-top);width:100%;height:calc(100% - env(safe-area-inset-top));border:0;background:transparent}
+</style>
+</head>
+<body>
+<div id="carga"><img src="https://lh3.googleusercontent.com/d/1U-lR8ovaBYDeX33gY1CTeICjiI-oZDqj=s192" alt="Taller"><div>Cargando el taller…</div></div>
+<!-- La app real (Google Apps Script). "credentialless" evita el error de varias cuentas de Google. -->
+<iframe id="app" credentialless src="https://script.google.com/macros/s/AKfycbyCcUMgDXHY71CCYWLCkjfkznhX0Soc6Ym8rf2djUHpTYF_7rIDauLIlYzGj--coRBS/exec" allow="camera; clipboard-write" title="Taller"></iframe>
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
