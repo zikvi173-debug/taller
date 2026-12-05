@@ -1,0 +1,16 @@
+{
+  "name": "Taller · Planchado y Pintura",
+  "short_name": "Taller",
+  "description": "Control del taller: carros, material, cobros y caja chica.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "https://lh3.googleusercontent.com/d/1U-lR8ovaBYDeX33gY1CTeICjiI-oZDqj=s192", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://lh3.googleusercontent.com/d/1U-lR8ovaBYDeX33gY1CTeICjiI-oZDqj=s512", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
